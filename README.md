@@ -107,3 +107,48 @@ Wireframes act as a low-cost, high-impact communication tool that gets all cross
 * **Developer Handoff:** High-fidelity wireframes (often using tools like **Figma**) provide developers with a **measurable reference**. This allows developers to easily inspect elements for dimensions, spacing, and font sizes, dramatically streamlining the handoff process and reducing guesswork.
 * **Early Feedback Loop:** They encourage clients and stakeholders to give **structural feedback** early in the process. Since wireframes are quick to create and easy to change, feedback received here is much cheaper to implement than changes requested after visual design or, worse, after coding has already begun.
 * **Scope Management:** By explicitly defining what features and content will appear on each screen, wireframes help **manage and control project scope** (preventing "scope creep") by setting clear expectations about the deliverable structure.
+
+
+## 💡 Real-World Scenario: Usability Issues Identified via Wireframing
+
+Here is a real-world scenario demonstrating how wireframing detected and resolved a critical usability flaw before any code was written, based on the principles outlined in your README.
+
+---
+
+### Scenario: E-commerce Checkout Flow
+
+A team was developing a **mobile application for an e-commerce store**. During the low-fidelity wireframing and prototyping phase, they mapped out the required steps for a user to complete a purchase (the checkout flow).
+
+#### The Usability Issue Identified
+
+The original wireframe included a multi-step checkout with the following sequence:
+
+1.  **Shipping Address** (Screen 1)
+2.  **Shipping Method** (Screen 2)
+3.  **Payment Details** (Screen 3)
+4.  **Review & Submit** (Screen 4)
+
+A quick **usability test** was conducted using the **interactive wireframe prototype** (created in a tool like Figma). Testers repeatedly demonstrated frustration and confusion between Screen 1 and Screen 2.
+
+**The specific issue:** The wireframe for **Screen 2 (Shipping Method)** required users to select a shipping option (e.g., Standard, Express). However, it did **not visually display the address** entered on Screen 1, nor did it show the final shipping costs. Users hesitated, clicking "back" to confirm the address and feeling uneasy about confirming a method without seeing the final calculated price relative to their location. This indicated a fundamental **information hierarchy** flaw—the user lacked critical context to make the necessary decision.
+
+#### Resolution and Impact
+
+The team resolved the issue by immediately modifying the wireframe:
+
+* **Resolution:** The **Screen 2 (Shipping Method)** wireframe was modified to include a highly visible, static component at the top: a **"Shipping Summary"** block. This block displayed the user's selected address (pulled from Screen 1) and showed a **running total of the calculated costs** (item subtotal + estimated shipping fee) that would update dynamically as the user selected Standard or Express options.
+* **Impact on the Final Product:**
+    * **Increased Conversion:** By providing essential information (address confirmation and dynamic pricing) exactly when the user needed to make the shipping decision, the final design significantly **reduced cognitive load and decision friction**.
+    * **Saved Time & Cost:** Because the change was made on the wireframe (moving and adding gray boxes and text placeholders), it took less than an hour. Had this issue been discovered during the QA phase on the fully coded app, the fix would have required front-end, back-end (API calculation integration), and QA time, costing **significantly more resources**.
+
+---
+
+## ✅ Role of Wireframing in User-Friendly Design
+
+Wireframing's primary role in ensuring a user-friendly design is to enforce a **"function-first"** development mindset. By abstracting away colors, images, and visual styling, wireframing forces the team to concentrate entirely on:
+
+1.  **Logical Flow:** Is the path the user takes to complete a goal the most direct and intuitive one?
+2.  **Information Hierarchy:** Is the right information available to the user at the exact moment they need to make a decision?
+3.  **Interaction Efficiency:** Are core tasks achievable with the minimum number of clicks or steps?
+
+In essence, wireframing is the process of testing and perfecting the **product’s usability skeleton** before the costly phase of adding the visual skin and muscle.
