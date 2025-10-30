@@ -54,3 +54,31 @@ Wireframes are categorized primarily by their level of detail, or **fidelity**. 
 ## 🔍 Fidelity of the Given Reference
 
 Based on the reference file provided, the wireframes in the Figma file are **High-Fidelity Wireframes**.
+
+***
+
+## 🛠️ Popular Wireframing Tools
+
+While the fundamental concepts of wireframing remain consistent, the tools used to create them vary widely, from simple sketching software to comprehensive design platforms.
+
+### Other Popular Tools
+
+Before the rise of all-in-one platforms, designers often relied on tools specializing in different fidelities:
+
+* **Balsamiq:** Famous for its distinctive **hand-drawn, sketchy style**. It is excellent for quickly generating **low-fidelity wireframes** to prioritize content and layout without getting distracted by visual polish.
+* **Sketch:** A long-time industry standard, particularly strong for macOS users. It’s a powerful vector editor widely used for high-fidelity wireframing and UI design, though it historically relied on third-party plugins for collaboration and prototyping.
+* **Adobe XD / Axure RP:** Tools that offer robust features for creating **complex interactive prototypes** and detailed high-fidelity wireframes, often favored by large enterprises for extensive documentation and conditional logic in prototypes.
+
+---
+
+### Recommended Tool: Figma
+
+Figma has become the dominant platform in the design world, largely replacing the need for separate tools for design, prototyping, and hand-off.
+
+| Feature | Why it is Useful for Wireframing |
+| :--- | :--- |
+| **Cloud-Based & Real-Time Collaboration** | All team members (designers, developers, stakeholders) can view and edit the wireframe simultaneously from any operating system, centralizing feedback and eliminating version control issues. |
+| **Prototyping Built-In** | You can easily connect your wireframe screens to create **interactive flows** (clickable prototypes). This allows for early, low-cost user testing and validation of the navigation structure. |
+| **Component System** | Designers can create **reusable UI elements** (like buttons, forms, and navigation bars). This is critical for building large, consistent wireframes quickly and making site-wide structural changes in seconds. |
+| **Developer Handoff** | For frontend developers, Figma is indispensable. It provides a dedicated **Inspect** panel that allows you to easily view and copy **CSS snippets** and measure spacing for the elements used in the final high-fidelity wireframe. |
+
