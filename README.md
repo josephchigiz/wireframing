@@ -32,3 +32,25 @@ The **Layout Structure** is the foundational grid or container system that organ
 * **Contribution Example:** *Specifying that the search bar must feature an **autocomplete** suggestion list and that clicking the "Add to Cart" button will update the small shopping cart icon instantly (an AJAX interaction) without requiring a full page reload.*
 
 ***
+
+## 🖼️ Types of Wireframes
+
+Wireframes are categorized primarily by their level of detail, or **fidelity**. The choice between **low-fidelity** and **high-fidelity** depends on the project stage and what needs to be communicated.
+
+### Low-Fidelity Wireframes
+
+* **Description:** These are the most basic, abstract representation of a design. They are often **simple sketches** on paper or quick, rough digital layouts. They intentionally lack detail, precision, and any visual design elements like typography or color.
+* **Focus:** Overall **structure**, **content placement**, and **navigation flow**.
+* **When Used:** **Early in the design process** (the ideation phase). They are ideal for initial concepting, quick communication of ideas, and validating fundamental information hierarchy and user flow with stakeholders or the internal team. They are perfect for rapid iteration.
+
+### High-Fidelity Wireframes
+
+* **Description:** These are more detailed and refined, closely resembling the final look and layout of the product. They usually include specific element sizing, real or near-real text content, clear visual grouping, and even simple interactive annotations (like button states).
+* **Focus:** **Specific layout**, **detailed element interaction**, and **accurate spacing/sizing**.
+* **When Used:** **Later in the design process**, after the core structure has been approved. They are used to finalize the layout before visual design begins, to hand off detailed specifications to the development team, or for use in early-stage **usability testing** where visual context is important.
+
+---
+
+## 🔍 Fidelity of the Given Reference
+
+Based on the reference file provided, the wireframes in the Figma file are **High-Fidelity Wireframes**.
